@@ -1,8 +1,8 @@
-# Module 13
+# Backend - Java Track - Module 13
 
-Source: Airtribe, Backend - Java Track (2027-01-10 to 2027-01-17)
+Dates: 2027-01-10 to 2027-01-17
 
-## Notes
+## Module description
 
 1. Rest API Best Practices I
 
@@ -11,3 +11,7 @@ Source: Airtribe, Backend - Java Track (2027-01-10 to 2027-01-17)
 2. A major highlight was managing entity relationships, especially many-to-many mappings, while addressing challenges like circular references using DTOs, proper ownership handling, and efficient database normalization techniques.
 
 3. Participants also explored best practices for scalable API design, CRUD operations, exception handling, server monitoring with Spring Boot Actuator, and the use of AI tools for automating API endpoint generation while maintaining strong core development fundamentals.
+
+## Lessons
+
+- (no sessions published yet)

@@ -1,8 +1,8 @@
-# Module 7
+# Backend - Java Track - Module 7
 
-Source: Airtribe, Backend - Java Track (2026-11-29 to 2026-12-06)
+Dates: 2026-11-29 to 2026-12-06
 
-## Notes
+## Module description
 
 1.Design Principles-II
 
@@ -24,22 +24,7 @@ Source: Airtribe, Backend - Java Track (2026-11-29 to 2026-12-06)
 
 -Coupling & Cohesion – Emphasis on low coupling, high cohesion, and separation of concerns for robust system design.
 
-## Session: Design Principles - II
+## Lessons
 
-[Resources shared on zoom chat] 
-
-https://klipit.in/nre10623- [Aashray -]
-
-
-
-https://tactiq.io/r/transcribing- [Onkar Swami]
-
-
-
-https://www.airtribe.live/backend-java/feedback/LL53E1URTWVD- [Saleha(Airtribe)]
-
-## Session: Design Patterns & Low Level Design
-
-[Resources shared on zoom chat] 
-
-https://tactiq.io/r/transcribing- [Onkar Swami]
+- [Design Principles - II](design-principles-ii.md) (PAST)
+- [Design Patterns & Low Level Design](design-patterns-low-level-design.md) (PAST)

@@ -1,8 +1,8 @@
-# Module 15
+# Backend - Java Track - Module 15
 
-Source: Airtribe, Backend - Java Track (2027-01-24 to 2027-01-31)
+Dates: 2027-01-24 to 2027-01-31
 
-## Notes
+## Module description
 
 1. Unit testing and integration testing
 
@@ -17,3 +17,7 @@ Source: Airtribe, Backend - Java Track (2027-01-24 to 2027-01-31)
 3. Test Optimization, Coverage & Scalability
 
 * Code coverage with Jacoco, parallel test execution, distributed testing approaches, performance considerations, and testing best practices in Agile environments.
+
+## Lessons
+
+- (no sessions published yet)

@@ -1,8 +1,8 @@
-# Module 11
+# Backend - Java Track - Module 11
 
-Source: Airtribe, Backend - Java Track (2026-12-27 to 2027-01-03)
+Dates: 2026-12-27 to 2027-01-03
 
-## Notes
+## Module description
 
 1.Learner Management System - Spring Boot
 
@@ -21,3 +21,7 @@ Spring Boot & JPA – Entities, repositories, services, REST controllers, databa
 Exception Handling – Checked vs. unchecked exceptions, custom exceptions, global handling with Controller Advice and @ExceptionHandler.
 
 Database Design – Many-to-many mappings, normalization, schema management, resolving cyclic dependencies with @JsonIgnore.
+
+## Lessons
+
+- (no sessions published yet)

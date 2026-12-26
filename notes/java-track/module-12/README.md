@@ -1,8 +1,8 @@
-# Module 12
+# Backend - Java Track - Module 12
 
-Source: Airtribe, Backend - Java Track (2027-01-03 to 2027-01-10)
+Dates: 2027-01-03 to 2027-01-10
 
-## Notes
+## Module description
 
 1. Entity Modelling and Databases 1 & 2
 
@@ -15,3 +15,7 @@ Explored REST API endpoint creation, parent-child relationships, many-to-many ma
 Learned normalization techniques, relationship ownership, DTO usage, and resolving circular references using annotations like @JsonIgnore.
 4. Exception Handling & Clean Architecture Principles
 Covered runtime exception management, JPQL querying, logging practices, and design principles like Single Responsibility and Law of Demeter.
+
+## Lessons
+
+- (no sessions published yet)

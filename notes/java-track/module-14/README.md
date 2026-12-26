@@ -1,8 +1,8 @@
-# Module 14
+# Backend - Java Track - Module 14
 
-Source: Airtribe, Backend - Java Track (2027-01-17 to 2027-01-24)
+Dates: 2027-01-17 to 2027-01-24
 
-## Notes
+## Module description
 
 1. Rest API and Best practices II & III
 1. Advanced REST API Design & Best Practices
@@ -16,3 +16,7 @@ Source: Airtribe, Backend - Java Track (2027-01-17 to 2027-01-24)
 3. Caching & Performance Optimization
 
 * Caching strategies, Redis integration, cache policies, database optimization, and improving API responsiveness.
+
+## Lessons
+
+- (no sessions published yet)

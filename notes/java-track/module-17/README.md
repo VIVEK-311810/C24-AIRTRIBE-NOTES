@@ -1,8 +1,8 @@
-# Module 17
+# Backend - Java Track - Module 17
 
-Source: Airtribe, Backend - Java Track (2027-02-07 to 2027-02-14)
+Dates: 2027-02-07 to 2027-02-14
 
-## Notes
+## Module description
 
 1. Async Programming II
 Synchronous vs Asynchronous Programming
@@ -19,3 +19,7 @@ Streaming & Reactive Concepts
 Exploring server-side and bi-directional streaming using Flux, handling real-time data, and managing large data streams efficiently.
 Threading, Concurrency & Performance
 Learning thread lifecycle, concurrency vs parallelism, synchronization, and best practices for efficient thread management in Java.
+
+## Lessons
+
+- (no sessions published yet)

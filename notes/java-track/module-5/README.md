@@ -1,8 +1,8 @@
-# Module 5
+# Backend - Java Track - Module 5
 
-Source: Airtribe, Backend - Java Track (2026-11-15 to 2026-11-22)
+Dates: 2026-11-15 to 2026-11-22
 
-## Notes
+## Module description
 
 2. OOPS-III
 
@@ -11,24 +11,7 @@ Source: Airtribe, Backend - Java Track (2026-11-15 to 2026-11-22)
 -Abstraction: Abstract classes & interfaces enforce structure and implementation.
 st system design.
 
-## Session: OOPS- III
+## Lessons
 
-[Resources shared on zoom chat] 
-
-https://klipit.in/lgq85725- [Aashray -]
-
-
-
-https://www.airtribe.live/backend-java/feedback/5O1H4ZP79ZN9- [Team Airtribe]
-
-
-
-https://drive.google.com/drive/folders/1EJGVmm1r5KhpNme5bxi9y--S1F32hHMs- [Shalini Singh]
-
-
-
-https://www.airtribe.live/backend-java/feedback/5O1H4ZP79ZN9- [Team Airtribe]
-
-## Session: OOPS - IV
-
-(no session resources)
+- [OOPS- III](oops-iii.md) (PAST)
+- [OOPS - IV](oops-iv.md) (PAST)

@@ -1,8 +1,8 @@
-# Module 16
+# Backend - Java Track - Module 16
 
-Source: Airtribe, Backend - Java Track (2027-01-31 to 2027-02-07)
+Dates: 2027-01-31 to 2027-02-07
 
-## Notes
+## Module description
 
 1. Authentication and Authorisation
 
@@ -23,3 +23,7 @@ Exploring password hashing, encryption vs. encoding, SSL/TLS, secure communicati
 
 1. We will explore asynchronous programming in depth, comparing synchronous vs. asynchronous and blocking vs. non-blocking operations, while understanding thread management, server behavior, and performance profiling with tools like VisualVM.
 2. We will implement efficient async API workflows, using WebClient, CompletableFuture, Mono/Flux, and reactor thread pools to improve server throughput, and later cover chaining async calls and parallel vs. serial executions.
+
+## Lessons
+
+- (no sessions published yet)
