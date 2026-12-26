@@ -19,4 +19,4 @@ Dates: 2026-11-08 to 2026-11-15
 
 - Project: Campus Cafe Inventory Manager (due 2026-11-14) - see ../../../cafe_inventory/
 - [OOPS - I](oops-i.md) (PAST)
-- [OOPS -II](oops-ii.md) (UPCOMING)
+- [OOPS -II](oops-ii.md) (PAST)

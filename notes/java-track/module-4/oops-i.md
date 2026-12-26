@@ -4,7 +4,150 @@
 - Speaker: Aashray
 - Status: PAST
 
-_No AI summary available for this session yet (recording not processed or not uploaded)._
+## Session notes (AI summary from Airtribe)
+
+# Session Overview
+
+These notes cover Java packages, fully qualified class names, imports, and how package names help avoid naming conflicts.  
+They also explain access modifiers, encapsulation, and a report-card exercise involving private fields and input validation.  
+A final reference answers a question about array creation and constructors.
+
+## Packages are namespaces
+
+A **package** groups Java types—such as classes—and provides a namespace for them. A class’s full identity is its package name followed by its class name, called its **fully qualified name**. For example, `school.math.Teacher` and `school.science.Teacher` are different types, even though both have the simple name `Teacher`.
+
+Packages let separate parts of a program, or separate libraries, use common class names without requiring every class name to be globally unique.
+
+> Think of a package as a namespace: it gives classes a longer, more specific name.
+
+Packages can have names that look hierarchical, such as `school.math`, but each exact package name is distinct. Sharing a prefix does not mean one package is automatically part of another: `school.math` and `school.science` are separate packages.
+
+An IDE may display packages in a folder-like structure, and source files are commonly arranged in matching directories. That is a useful visualization, but package identity comes from the package name—not from how many directory levels separate two files.
+
+**Key insight:** For questions such as package-level access, the important test is whether two classes belong to the **same exact package**, not whether their package names share a prefix.
+
+**Key takeaway:** A package provides a namespace; its folder-like display is a way to organize and visualize source files.
+
+## Imports and fully qualified names
+
+An **import** lets you refer to a class by its simple name instead of repeating its fully qualified name. It does not create a class; it makes the class’s name available for use in the source file.
+
+```java
+import school.Teacher;
+
+class Demo {
+    Teacher teacher = new Teacher();
+}
+```
+
+If `Demo` and `Teacher` are in the same package, `Demo` can use `Teacher` by its simple name without an import.
+
+If two packages each contain a class named `Teacher`, their fully qualified names distinguish them. You can import one and use its simple name while referring to the other by its fully qualified name:
+
+```java
+import school.math.Teacher;
+
+class Demo {
+    Teacher mathTeacher = new Teacher();
+    school.science.Teacher scienceTeacher =
+        new school.science.Teacher();
+}
+```
+
+Java does not provide import aliases in this situation. If two classes with the same simple name would otherwise conflict, use fully qualified names to make the intended class explicit. A fully qualified reference does not need an import.
+
+> When class names collide, the package-qualified name tells Java exactly which class you mean.
+
+**Key takeaway:** Use imports for readability; use fully qualified names when you need to distinguish classes with the same simple name.
+
+## Access modifiers and package access
+
+For fields and methods, access modifiers determine where a member can be used:
+
+- **`private`**: accessible only inside the class that declares it.
+- **Package-private** (also called *default access*): accessible to classes in the same package, but not to classes in a different package.
+- **`public`**: accessible from other classes wherever the declaring type itself is accessible.
+
+If no access modifier is written for a field or method, it has package-private access. You do **not** write `default` as an access-modifier keyword.
+
+| Where access occurs | `private` member | Package-private member | `public` member |
+|---|---:|---:|---:|
+| Inside the declaring class | Yes | Yes | Yes |
+| In another class in the same package | No | Yes | Yes |
+| In a different package | No | No | Yes |
+
+This use of “default” means the modifier is omitted. It is distinct from a `default` method in an interface. **`protected`** was deferred for later coverage.
+
+**Key takeaway:** An omitted access modifier on a field or method means package-private access.
+
+## Encapsulation and controlled access
+
+**Encapsulation** means bundling data and the methods that operate on it into a unit, such as a class. Access control supports encapsulation by controlling how other code can interact with that data.
+
+Consider a bank account. Other code should not be able to directly replace its balance with any value it chooses. A class can keep the balance private and expose only the operations that callers are meant to use.
+
+> Encapsulation is not just putting data and methods together; access control helps ensure data is used in permitted ways.
+
+A **getter** returns a field’s value; a **setter** updates it. A private field remains inaccessible directly from other classes even when those classes have a reference to its object. They must use an accessible method if the class provides one.
+
+| What callers should be able to do | What to expose |
+|---|---|
+| Neither read nor write the field | Keep it private; expose no getter or setter |
+| Read, but not write | Provide a getter only |
+| Write, but not read | Provide a setter only |
+| Read and write | Provide both a getter and a setter |
+
+A setter can validate a value before storing it. For important state, it can be better to expose meaningful operations—such as `deposit` and `withdraw`—rather than a general-purpose `setBalance` method. Those operations let the class control how its state changes.
+
+**Watch out:** A setter is not automatically safe just because it is a method. It needs appropriate validation and logic. A field’s type alone does not enforce business rules: an `int` does not, for example, enforce that a value must be between 0 and 100.
+
+**Key insight:** Keep fields private when you need control over what values can be stored; expose only the operations callers should be allowed to perform.
+
+**Key takeaway:** Encapsulation protects state by making the class—not its callers—the authority on how that state is read or changed.
+
+## Report-card exercise and input validation
+
+The exercise was to design a `StudentReportCard` class with these private fields:
+
+- Student name and roll number
+- Math, science, and English scores
+
+The constructor accepts the name and roll number. The class provides public getters for all fields and public setters for the three scores. Each setter accepts a score only if it is between 0 and 100; otherwise, it prints an error message and leaves the existing score unchanged.
+
+A public `getPercentage` method returns the average of the three scores. The exercise also calls for a public grade method and a method to print the report card. The stated grade rule was **80% or higher → A**, with **F** as the fallback; the other grade thresholds and exact output format are not specified here.
+
+Another class should use the report-card object’s constructor and methods rather than accessing its private fields directly. For example, it can set scores through the public setters and then call the report method.
+
+**Watch out:** If a score is invalid, make sure the report card handles that state clearly. For an interactive program, you could prompt again until the user supplies a valid score.
+
+When discussing edge cases in an interview, show what the current implementation does, identify what needs handling, and explain a possible approach. Implement the additional case if asked. Obvious, basic edge cases deserve attention; for more involved cases, explain what remains to be handled and clarify whether the interviewer wants it implemented.
+
+**Key insight:** A class can enforce rules at the point where its data changes, so callers cannot bypass those rules by assigning fields directly.
+
+**Key takeaway:** Use private fields and validated public methods to keep report-card data within its intended rules.
+
+## Array creation and constructors
+
+A class instance is created with `new ClassName(...)`, which invokes a constructor. Array creation is a special case: `new int[5]` creates an integer array of length five; it does not call a user-defined constructor.
+
+```java
+int[] scores = new int[5];
+```
+
+The brackets in `int[]` indicate an array type; the brackets in `new int[5]` specify the array’s length. Arrays can hold elements of a particular type, including primitive values or references to objects.
+
+**Key takeaway:** `new int[5]` creates an array; it is not a call to a class constructor.
+
+## Quick reference
+
+- **Fully qualified name:** package name + class name, e.g. `school.math.Teacher`.
+- **Import:** lets you use a type’s simple name; it does not create a class.
+- **Same simple name in different packages:** use fully qualified names to distinguish the types.
+- **Same package:** classes can use each other’s package-private members; they cannot directly access each other’s private members.
+- **No access modifier on a field or method:** package-private access.
+- **Private field:** expose a getter, setter, or meaningful operation only if callers should have that capability.
+- **Validation:** check a value before storing it; reject invalid input without changing the existing value.
+- **Array creation:** `new int[5]` creates an array; it does not invoke a user-defined constructor.
 
 ## Attachment: Week 2 Session 1 and Session 2 - BEL.pptx.pdf (SESSION_DECK)
 Saved: `week-2-session-1-and-session-2-bel-pptx.pdf`
