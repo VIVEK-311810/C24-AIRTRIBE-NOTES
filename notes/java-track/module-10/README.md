@@ -12,4 +12,11 @@ Rest API with Springboot
 
 ## Lessons
 
-- (no sessions published yet)
+- [Introduction to Low-Level Design](introduction-to-low-level-design.md) (video)
+- [Problem solving approach for low level design](problem-solving-approach-for-low-level-design.md) (video)
+- [What are the different diagrammatical representations required for low level design](what-are-the-different-diagrammatical-representations-required-for-low-level-design.md) (video)
+- [Understanding LLD warehouse examples](understanding-lld-warehouse-examples.md) (video)
+- [Example of 2 design patterns for Structural Design pattern](example-of-2-design-patterns-for-structural-design-pattern.md) (video)
+- [Example of 2 design patterns for Creational Design pattern](example-of-2-design-patterns-for-creational-design-pattern.md) (video)
+- [Example of 2 design patterns for Behavioral Design pattern](example-of-2-design-patterns-for-behavioral-design-pattern.md) (video)
+- [Assignment: OrderHub](assignment-orderhub.md) (assignment)

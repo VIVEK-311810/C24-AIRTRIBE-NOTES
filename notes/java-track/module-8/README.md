@@ -20,3 +20,7 @@ We will cover functional and non-functional requirements, including vehicle cate
 
 - [Design Principles And Design Patterns - 2](design-principles-and-design-patterns-2.md) (PAST)
 - [Design Principles And Design Patterns - 3](design-principles-and-design-patterns-3.md) (PAST)
+- [What are SOLID Principles](what-are-solid-principles.md) (video)
+- [Design Patterns Basics: Factory and Builder Pattern Explained](design-patterns-basics-factory-and-builder-pattern-explained.md) (video)
+- [Difference between runtime and compile time polymorphism](difference-between-runtime-and-compile-time-polymorphism.md) (video)
+- [When to use abstract classes vs when to use interfaces](when-to-use-abstract-classes-vs-when-to-use-interfaces.md) (video)
